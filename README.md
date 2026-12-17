@@ -21,6 +21,16 @@ This is a UI extension for ComfyUI adding an additional inference focused UI, th
 
 Link: https://github.com/light-and-ray/Minimalistic-Comfy-Wrapper-WebUI
 
+## ● Jopa
+
+![Jopa's public Video Studio demo](/assets/Jopa.jpg)
+
+Jopa is a no-build, MIT-licensed studio template for image and video workflows. The local add-on opens at `/jopa/` on your existing ComfyUI server and maps exported API workflows to forms. The public demo uses sample media and does not render.
+
+Link: https://github.com/Vovala14/Jopa
+
+Demo: https://vovala14.github.io/Jopa/
+
 ## ● Open Creative Studio for ComfyUI
 
 ![](/assets/Open%20Creative%20Studio.jpg)
